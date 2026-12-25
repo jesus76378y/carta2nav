@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Un abrazo para tu corazón</title>
+<meta name="claude:search" content="Carta de Navidad interactiva para una relación a distancia. Se abre un sobre, se encienden esferas con deseos, se acercan dos estrellas y se envía un abrazo. Cielo nocturno con nieve.">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Lora&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0);--n:#14213d;--p:#fdf8ef;--t:#2b2a33;--r:#b5283c;--o:#f2c14e}
+body{margin:0;background:var(--n);color:var(--p);font:17px/1.75 Lora,Georgia,serif;text-align:center}
+main{max-width:34rem;margin:auto;padding:24px 18px 60px;position:relative;z-index:1}
+h1,h2{font-family:'Dancing Script',cursive;color:var(--o);line-height:1.2}
+h1{font-size:2.8rem}h2{font-size:2rem;margin-top:56px}
+button{font:inherit;cursor:pointer;border:0;border-radius:30px;padding:12px 24px;background:var(--r);color:#fff}
+button:focus-visible,input:focus-visible{outline:3px solid var(--o)}
+#sobre{font-size:6rem;background:none}
+#carta[hidden]{display:none}
+.papel{background:var(--p);color:var(--t);text-align:left;padding:8px 22px;border-radius:6px;border-top:8px solid var(--r)}
+.esferas{display:flex;justify-content:center;gap:12px}
+.esferas button{width:64px;height:64px;padding:0;border-radius:50%;font-size:1.6rem}
+.cielo{display:flex;justify-content:space-between;font-size:2rem;transition:padding 1s}
+input{width:100%;accent-color:var(--o)}
+.f{position:fixed;top:-20px;pointer-events:none;animation:c linear forwards}
+@keyframes c{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.f{display:none}}
+body{background:radial-gradient(circle at 50% 0,#2b3f73,#14213d 45%,#0a1128) fixed}
+.luces{display:flex;justify-content:space-between;border-top:2px solid #6b8f71;margin-bottom:20px}
+.luces i{width:10px;height:15px;border-radius:50%;background:var(--o);box-shadow:0 0 12px 3px var(--o);animation:l 1.6s infinite alternate}
+.luces i:nth-child(even){background:#ff6b7a;box-shadow:0 0 12px 3px #ff6b7a;animation-delay:.8s}
+@keyframes l{to{opacity:.35}}
+h1{font-size:3.2rem;text-shadow:0 0 18px #f2c14e88}
+#sobre{display:block;position:relative;width:260px;height:170px;margin:36px auto;padding:0;border-radius:8px;background:#b5283c;box-shadow:0 18px 40px #0008;overflow:hidden}
+#sobre::before{content:"";position:absolute;inset:0 0 45% 0;background:#d0394f;clip-path:polygon(0 0,100% 0,50% 100%)}
+#sobre::after{content:"❤";position:absolute;left:102px;top:66px;width:56px;height:56px;border-radius:50%;background:var(--o);color:#8c1c2e;font-size:1.8rem;line-height:56px}
+.papel{padding:20px 24px;border:0;border-radius:4px;background:var(--p);box-shadow:0 0 0 6px var(--p),0 0 0 8px var(--o),0 20px 45px #0009;line-height:1.9;animation:a 1.2s ease}
+.papel::before{content:"🎄 ✨ 🎄";display:block;text-align:center;font-size:1.5rem}
+.papel p:last-child{font:600 1.6rem/1.4 'Dancing Script',cursive;color:var(--r);text-align:right}
+@keyframes a{from{opacity:0;transform:translateY(40px)}}
+@media(prefers-reduced-motion:reduce){.papel,.luces i{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<div class="luces" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<h1>Un abrazo para tu corazón</h1>
+<div id="inicio"><p>Hay algo guardado para ti</p><button id="sobre" aria-label="Abrir la carta"></button><p>Toca el sobre</p></div>
+<div id="carta" hidden>
+<div class="papel">
+<p>Esta noche no quiero dejar pasar la oportunidad de decirte lo importante que eres para mí<br>Gracias a la vida por haberte puesto en mi camino y por dejarnos intentarlo otra vez</p>
+<p>Quiero que tu Navidad sea tranquila y bonita<br>Ojalá por un ratito sueltes todo lo que te preocupa y te permitas sonreír sin prisa<br>Si el año te pesó mucho recuerda que no tienes que cargarlo sola</p>
+<p>Aunque hoy nos separen los kilómetros quiero ser quien te escuche sin juzgarte<br>Quiero que una palabra mía te llegue justo cuando la necesites y que conmigo no tengas que fingir que todo está bien</p>
+<p>Si tu corazón está cansado date tiempo<br>No hace falta tener todas las respuestas ahora<br>Yo quiero caminar a tu ritmo y cuidar lo que estamos construyendo</p>
+<p>Mereces un amor sincero y alguien que valore cada detalle tuyo<br>Mereces recibir todo ese cariño que sabes dar</p>
+<p>Sueño con el día en que por fin pueda verte<br>Imagino tenerte entre mis brazos y mirarte sin prisa y llenarte de besos<br>Hasta entonces te abrazo con el pensamiento</p>
+<p>Que esta noche no solo brillen las luces de tu casa<br>Que también se encienda en ti la ilusión de un nuevo comienzo<br>Y que al despedir el año sientas que todavía nos quedan muchas cosas lindas por vivir</p>
+<p>Feliz Navidad 🎄🤍</p>
+<p>Con todo mi cariño y la esperanza puesta en nosotros. ❤️</p>
+</div>
+<h2>Tres deseos para ti</h2>
+<div class="esferas">
+<button data-d="Que tengas paz incluso en los días difíciles" aria-label="Primer deseo">🎁</button>
+<button data-d="Que nunca te falten motivos para sonreír" aria-label="Segundo deseo">⭐</button>
+<button data-d="Que pronto podamos mirarnos frente a frente" aria-label="Tercer deseo">❤️</button>
+</div>
+<p id="deseo" aria-live="polite">Toca cada uno</p>
+<h2>Acércanos</h2>
+<div class="cielo" id="cielo"><span>🌟</span><span>🌟</span></div>
+<input type="range" id="dist" value="0" aria-label="Acercar las estrellas">
+<p id="msg" aria-live="polite">Desliza para acortar la distancia</p>
+<h2>Un abrazo desde lejos</h2>
+<button id="abrazo">Toca para recibirlo 🤗</button>
+<p id="resp" aria-live="polite"></p>
+</div>
+</main>
+<script>
+const $=i=>document.getElementById(i);
+function cae(s){const e=document.createElement('span');e.className='f';e.textContent=s;e.style.left=Math.random()*95+'vw';e.style.animationDuration=4+Math.random()*5+'s';document.body.append(e);e.onanimationend=()=>e.remove()}
+const lluvia=s=>{for(let i=0;i<30;i++)setTimeout(()=>cae(s),i*60)};
+setInterval(()=>cae('❄'),500);
+$('sobre').onclick=()=>{$('inicio').hidden=true;$('carta').hidden=false;lluvia('🤍')};
+document.querySelectorAll('[data-d]').forEach(b=>b.onclick=()=>{$('deseo').textContent=b.dataset.d;cae(b.textContent)});
+$('dist').oninput=e=>{const v=+e.target.value;$('cielo').style.padding='0 '+v*.43+'%';$('msg').textContent=v>97?'Así de cerca quiero estar de ti ❤️':'Cada día un poquito más cerca'};
+$('abrazo').onclick=()=>{$('resp').textContent='Te abrazo fuerte con la imaginación hasta que pueda hacerlo de verdad';lluvia('❤️');navigator.vibrate&&navigator.vibrate([200,100,400])};
+</script>
+</body>
+</html>
